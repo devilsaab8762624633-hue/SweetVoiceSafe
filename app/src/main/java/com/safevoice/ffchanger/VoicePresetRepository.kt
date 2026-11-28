@@ -1,8 +1,8 @@
 package com.safevoice.ffchanger
-private data class Quad<A, B, C, D>(val first: A, val second: B, val third: C, val fourth: D)
 
 import java.util.Locale
 import kotlin.math.pow
+private data class Quad<A, B, C, D>(val first: A, val second: B, val third: C, val fourth: D)
 
 enum class AgeGroup(val label: String) {
     AGE_12_14("12–14 yrs"),
@@ -62,4 +62,4 @@ object VoicePresetRepository {
             val frac = groupIndex / 66f
             val semitones = baseSemi + (frac - 0.5f) * semiSpread
             val thinHz = baseThin + ((groupIndex % 7) - 3) * 8f
-            val softHz = baseSoft - ((groupIndex % 5) * 180f)
+            val softHz = baseSoft - ((groupIndex % 5) * 180f))
